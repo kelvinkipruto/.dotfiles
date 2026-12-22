@@ -86,7 +86,6 @@
                   "null-dev/firefox-profile-switcher/firefox-profile-switcher-connector"
                 ];
                 casks = [
-                  "alielsokary/tap/caskhub"
                   "microsoft/sysinternalstap/zoomit"
                 ];
                 commands = [ ];

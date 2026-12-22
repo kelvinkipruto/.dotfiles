@@ -11,7 +11,6 @@
     taps = [
       "homebrew/services"
       "null-dev/firefox-profile-switcher"
-      "alielsokary/tap"
       "microsoft/sysinternalstap"
     ];
     brews = [
@@ -26,7 +25,7 @@
       "alacritty"
       "alt-tab"
       "brave-browser"
-      "alielsokary/tap/caskhub"
+      "caskhub"
       "chatgpt"
       # Firefox (release + DevEdition) as casks on Darwin.
       # Homebrew casks install real, writable .app bundles into /Applications which is
